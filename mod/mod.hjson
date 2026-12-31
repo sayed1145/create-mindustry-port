@@ -1,0 +1,10 @@
+name: "create"
+displayName: "机械动力"
+author: "sayed1145"
+main: "create.CreateMod"
+description: "把 Minecraft 模组 Create（机械动力）的核心玩法带进像素工厂：传动杆、齿轮、水车、风车、应力系统，以及石磨、压力机、搅拌器、粉碎轮、鼓风机、序列装配、机械臂和土豆加农炮。非官方同人移植。"
+subtitle: "用旋转驱动你的工厂"
+version: "1.0.0"
+minGameVersion: "160"
+java: true
+hidden: false
